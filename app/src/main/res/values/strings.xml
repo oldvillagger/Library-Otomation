@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kütüphane Otomasyon</string>
+
+    <!-- Genel -->
+    <string name="tamam">Tamam</string>
+    <string name="iptal">İptal</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="sil">Sil</string>
+    <string name="duzenle">Düzenle</string>
+    <string name="ekle">Ekle</string>
+    <string name="ara">Ara…</string>
+    <string name="yukle">Yükleniyor…</string>
+    <string name="bos_liste">Kayıt bulunamadı.</string>
+    <string name="hata">Hata</string>
+    <string name="basarili">Başarılı</string>
+    <string name="onayla">Onayla</string>
+    <string name="evet">Evet</string>
+    <string name="hayir">Hayır</string>
+    <string name="kapat">Kapat</string>
+    <string name="geri">Geri</string>
+    <string name="detay">Detay</string>
+
+    <!-- Giriş -->
+    <string name="giris_yap">Giriş Yap</string>
+    <string name="kullanici_adi">Kullanıcı Adı / E-posta</string>
+    <string name="sifre">Şifre</string>
+    <string name="admin_girisi">Admin Girişi</string>
+    <string name="kullanici_girisi">Kullanıcı Girişi</string>
+    <string name="uyeye_git">Üye Değilsiniz? Kayıt Olun</string>
+    <string name="giris_basarili">Giriş başarılı!</string>
+    <string name="hatali_giris">Kullanıcı adı veya şifre hatalı!</string>
+    <string name="alan_bos">Bu alan boş olamaz.</string>
+    <string name="hos_geldiniz">Hoş Geldiniz</string>
+    <string name="kutuphane_sistemi">Kütüphane Yönetim Sistemi</string>
+
+    <!-- Kayıt -->
+    <string name="kayit_ol">Kayıt Ol</string>
+    <string name="ad_soyad">Ad Soyad</string>
+    <string name="eposta">E-posta</string>
+    <string name="telefon">Telefon</string>
+    <string name="tc_kimlik">TC Kimlik No</string>
+    <string name="sifre_tekrar">Şifre Tekrar</string>
+    <string name="sifreler_eslesmiyor">Şifreler eşleşmiyor!</string>
+    <string name="kayit_basarili">Kayıt başarılı! Giriş yapabilirsiniz.</string>
+    <string name="eposta_kayitli">Bu e-posta zaten kayıtlı!</string>
+    <string name="zaten_uyeyim">Zaten üye misiniz? Giriş Yapın</string>
+
+    <!-- Admin Dashboard -->
+    <string name="panel">Yönetim Paneli</string>
+    <string name="toplam_kitap">Toplam Kitap</string>
+    <string name="toplam_uye">Toplam Üye</string>
+    <string name="aktif_kiralama">Aktif Kiralama</string>
+    <string name="geciken_kitap">Geciken Kitap</string>
+    <string name="son_islemler">Son İşlemler</string>
+    <string name="iyi_gunler">İyi günler</string>
+
+    <!-- Kitaplar -->
+    <string name="kitaplar">Kitaplar</string>
+    <string name="kitap_ekle">Kitap Ekle</string>
+    <string name="kitap_duzenle">Kitap Düzenle</string>
+    <string name="kitap_sil">Kitap Sil</string>
+    <string name="kitap_adi">Kitap Adı</string>
+    <string name="yazar">Yazar</string>
+    <string name="isbn">ISBN</string>
+    <string name="kategori">Kategori</string>
+    <string name="toplam_kopya">Toplam Kopya</string>
+    <string name="mevcut_kopya">Mevcut Kopya</string>
+    <string name="yayin_yili">Yayın Yılı</string>
+    <string name="aciklama">Açıklama</string>
+    <string name="kitap_sil_onay">Bu kitabı silmek istediğinizden emin misiniz?</string>
+    <string name="kitap_eklendi">Kitap başarıyla eklendi.</string>
+    <string name="kitap_guncellendi">Kitap başarıyla güncellendi.</string>
+    <string name="kitap_silindi">Kitap başarıyla silindi.</string>
+    <string name="kitap_mevcut">Mevcut</string>
+    <string name="kitap_kirada">Kirada</string>
+    <string name="stok_yok">Stok yok</string>
+    <string name="tum_kategoriler">Tüm Kategoriler</string>
+    <string name="kitap_bulunamadi">Kitap bulunamadı.</string>
+
+    <!-- Üyeler -->
+    <string name="uyeler">Üyeler</string>
+    <string name="uye_ekle">Üye Ekle</string>
+    <string name="uye_duzenle">Üye Düzenle</string>
+    <string name="uye_sil">Üye Sil</string>
+    <string name="uye_sil_onay">Bu üyeyi silmek istediğinizden emin misiniz?</string>
+    <string name="uye_eklendi">Üye başarıyla eklendi.</string>
+    <string name="uye_guncellendi">Üye başarıyla güncellendi.</string>
+    <string name="uye_silindi">Üye başarıyla silindi.</string>
+    <string name="kayit_tarihi">Kayıt Tarihi</string>
+    <string name="aktif_kitap_sayisi">Aktif Kitap Sayısı</string>
+
+    <!-- Kiralamalar -->
+    <string name="kiralamalar">Kiralamalar</string>
+    <string name="yeni_kiralama">Yeni Kiralama</string>
+    <string name="kitap_iade">Kitap İade</string>
+    <string name="baslangic_tarihi">Başlangıç Tarihi</string>
+    <string name="bitis_tarihi">Bitiş Tarihi</string>
+    <string name="iade_tarihi">İade Tarihi</string>
+    <string name="kiralama_suresi">Kiralama Süresi</string>
+    <string name="gun">gün</string>
+    <string name="aktif">Aktif</string>
+    <string name="iade_edildi">İade Edildi</string>
+    <string name="gecikti">Gecikti</string>
+    <string name="tum_durum">Tüm Durumlar</string>
+    <string name="uye_sec">Üye Seçin</string>
+    <string name="kitap_sec">Kitap Seçin</string>
+    <string name="kiralama_basarili">Kiralama işlemi başarılı!</string>
+    <string name="iade_basarili">Kitap iade edildi!</string>
+    <string name="kiralama_sil_onay">Bu kiralama kaydını silmek istediğinizden emin misiniz?</string>
+    <string name="tarih_sec">Tarih Seçin</string>
+    <string name="sure_sec">Süre Seçin</string>
+    <string name="not_ekle">Not ekleyin (isteğe bağlı)</string>
+    <string name="gec_donus">Geç dönüş</string>
+    <string name="gun_kaldi">gün kaldı</string>
+    <string name="gun_gec">gün geç</string>
+    <string name="kiralayan">Kiralayan</string>
+    <string name="kitap">Kitap</string>
+    <string name="iade_et">İade Et</string>
+
+    <!-- Kullanıcı Paneli -->
+    <string name="kitaplara_goz_at">Kitaplara Göz At</string>
+    <string name="kiraladiklari">Kiraladıklarım</string>
+    <string name="profil">Profil</string>
+    <string name="cikis_yap">Çıkış Yap</string>
+    <string name="cikis_onay">Çıkış yapmak istediğinizden emin misiniz?</string>
+    <string name="hic_kiralama_yok">Henüz kitap kiralamadınız.</string>
+    <string name="kullanilabilir_kitaplar">Kullanılabilir Kitaplar</string>
+
+    <!-- Kategoriler -->
+    <string name="kategori_roman">Roman</string>
+    <string name="kategori_bilim">Bilim</string>
+    <string name="kategori_tarih">Tarih</string>
+    <string name="kategori_felsefe">Felsefe</string>
+    <string name="kategori_cocuk">Çocuk</string>
+    <string name="kategori_egitim">Eğitim</string>
+    <string name="kategori_teknoloji">Teknoloji</string>
+    <string name="kategori_sanat">Sanat</string>
+    <string name="kategori_spor">Spor</string>
+    <string name="kategori_diger">Diğer</string>
+</resources>
