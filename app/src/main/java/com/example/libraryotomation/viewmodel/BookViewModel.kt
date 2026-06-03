@@ -9,10 +9,10 @@ import kotlinx.coroutines.launch
 
 class BookViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val repository: BookRepository
-    val allBooks: LiveData<List<Book>>
-    val availableBooks: LiveData<List<Book>>
-    val totalBookCount: LiveData<Int>
+    private val repository = BookRepository(AppDatabase.getDatabase(application).bookDao())
+    val allBooks: LiveData<List<Book>> = repository.allBooks
+    val availableBooks: LiveData<List<Book>> = repository.availableBooks
+    val totalBookCount: LiveData<Int> = repository.totalBookCount
 
     private val _searchQuery = MutableLiveData("")
     private val _selectedCategory = MutableLiveData("")
@@ -32,11 +32,6 @@ class BookViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     init {
-        val db = AppDatabase.getDatabase(application)
-        repository = BookRepository(db.bookDao())
-        allBooks = repository.allBooks
-        availableBooks = repository.availableBooks
-        totalBookCount = repository.totalBookCount
     }
 
     fun setSearchQuery(query: String) { _searchQuery.value = query }

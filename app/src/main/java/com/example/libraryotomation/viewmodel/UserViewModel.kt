@@ -10,9 +10,9 @@ import kotlinx.coroutines.launch
 
 class UserViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val repository: UserRepository
-    val allMembers: LiveData<List<User>>
-    val memberCount: LiveData<Int>
+    private val repository = UserRepository(AppDatabase.getDatabase(application).userDao())
+    val allMembers: LiveData<List<User>> = repository.allMembers
+    val memberCount: LiveData<Int> = repository.memberCount
 
     private val _searchQuery = MutableLiveData("")
     val filteredMembers: LiveData<List<User>> = _searchQuery.switchMap { query ->
@@ -29,10 +29,6 @@ class UserViewModel(application: Application) : AndroidViewModel(application) {
     val errorMessage: LiveData<String?> get() = _errorMessage
 
     init {
-        val db = AppDatabase.getDatabase(application)
-        repository = UserRepository(db.userDao())
-        allMembers = repository.allMembers
-        memberCount = repository.memberCount
     }
 
     fun setSearchQuery(query: String) { _searchQuery.value = query }

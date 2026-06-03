@@ -10,10 +10,10 @@ import kotlinx.coroutines.launch
 
 class RentalViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val repository: RentalRepository
-    val allRentals: LiveData<List<RentalWithDetails>>
-    val activeRentalCount: LiveData<Int>
-    val overdueRentalCount: LiveData<Int>
+    private val repository = RentalRepository(AppDatabase.getDatabase(application).rentalDao())
+    val allRentals: LiveData<List<RentalWithDetails>> = repository.allRentals
+    val activeRentalCount: LiveData<Int> = repository.activeRentalCount
+    val overdueRentalCount: LiveData<Int> = repository.overdueRentalCount
 
     private val _statusFilter = MutableLiveData("")
     val filteredRentals: LiveData<List<RentalWithDetails>> = _statusFilter.switchMap { status ->
@@ -24,11 +24,6 @@ class RentalViewModel(application: Application) : AndroidViewModel(application) 
     val operationResult: LiveData<String?> get() = _operationResult
 
     init {
-        val db = AppDatabase.getDatabase(application)
-        repository = RentalRepository(db.rentalDao())
-        allRentals = repository.allRentals
-        activeRentalCount = repository.activeRentalCount
-        overdueRentalCount = repository.overdueRentalCount
         updateOverdueStatuses()
     }
 
